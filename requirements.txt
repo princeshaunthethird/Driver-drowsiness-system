@@ -1,0 +1,29 @@
+# Core Framework
+flask==3.0.3
+flask-cors==4.0.1
+flask-socketio==5.3.6
+eventlet==0.36.1          # Enables async video streaming via Socket.IO
+python-engineio==4.9.1
+python-socketio==5.11.3
+
+# Computer Vision / AI
+opencv-python==4.9.0.80
+mediapipe==0.10.14
+ultralytics==8.3.5         # YOLOv8
+torch==2.5.1
+torchvision==0.20.1
+pillow==10.4.0
+
+# Data Science / ML
+numpy==1.26.4
+scipy==1.13.1
+pandas==2.2.2
+scikit-learn==1.5.2
+joblib==1.4.2
+
+# Utilities
+imutils==0.5.4
+tqdm==4.66.5               # optional progress bars for training (safe to keep)
+
+# Optional (used by matplotlib if you visualize training or EAR/MAR)
+matplotlib==3.9.2
