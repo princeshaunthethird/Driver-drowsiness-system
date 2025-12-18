@@ -273,5 +273,6 @@ This project is open-source for educational and research purposes.
 
 ## 👨‍💻 Authors
 
-Developed by **[Your Name / Team Name]**
+Developed by **[Shaun Dias and Team]**
 Built using **Python, OpenCV, Flask, YOLOv8, MediaPipe, and scikit-learn.**
+
